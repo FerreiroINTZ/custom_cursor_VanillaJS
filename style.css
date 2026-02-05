@@ -1,0 +1,83 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background: #101010;
+    color: white;
+    height: 200vh;
+    cursor: none;
+    overflow: hidden;
+}
+
+body:active > #cursor{
+    transform: scale(0);
+}
+
+body:hover > #cursorFolower{
+    opacity: 1;
+}
+
+#cursor{
+    display: block;
+    --size: 20px;
+    background: white;
+    width: var(--size);
+    height: var(--size);
+    border-radius: var(--size);
+    position: fixed;
+    transform: translate();
+    pointer-events: none;
+    z-index: 100001;
+    opacity: 0;
+}
+
+#cursorFolower{
+    --size: 40px;
+    display: block;
+    width: var(--size);
+    height: var(--size);
+    background: grey;
+    border-radius: var(--size);
+    position: fixed;
+    user-select: none;
+    pointer-events: none;
+    top: 10px;
+    z-index: 10000;
+    opacity: 0;
+
+    div{
+        width: 50%;
+        height: 50%;
+        border-radius: 5px;
+    }
+
+    .video{
+        background: red;
+    }
+
+    .link{
+        background: purple;
+    }
+}
+
+.interativo{
+    width: 100px;
+    height: 100px;
+    transition: .3s;
+
+    &:hover{
+        font-size: 30px;
+    }
+}
+
+#video{
+    background: blue;
+}
+
+#link{
+    margin-top: 30px;
+    background: green;
+}
